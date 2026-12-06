@@ -1,0 +1,6 @@
+{
+  "name": "Smart Classbook AI",
+  "description": "Biến dữ liệu Sổ đầu bài thành thông tin thi đua thông minh — Hệ thống quản lý, số hóa, phân tích và hỗ trợ Gemini AI theo dõi thi đua các lớp THPT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
